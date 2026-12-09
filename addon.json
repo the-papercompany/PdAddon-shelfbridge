@@ -1,0 +1,23 @@
+{
+  "id": "shelfbridge",
+  "name": "서재 발행소",
+  "version": "0.1.0",
+  "description": "서재를 외부 저장소나 공유 폴더로 발행하고 열람·구독합니다.",
+  "icon": "icon.svg",
+  "author": "페이퍼컴퍼니",
+  "license": "AGPL-3.0",
+  "repository": "https://github.com/the-papercompany/PdAddon-shelfbridge",
+  "api_version": 1,
+  "entries": {
+    "right_rail": { "icon": "icon.svg", "label": "서재 발행소" },
+    "workspace_page": {
+      "icon": "icon.svg",
+      "label": "서재 발행소",
+      "layout": "document",
+      "singleton": true,
+      "launch_mode": "tab",
+      "toolbar": true
+    }
+  },
+  "has_settings": true
+}
