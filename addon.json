@@ -1,8 +1,9 @@
 {
   "id": "shelfbridge",
   "name": "서재 발행소",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "서재를 외부 저장소나 공유 폴더로 발행하고 열람·구독합니다.",
+  "categories": ["integration"],
   "icon": "icon.svg",
   "author": "페이퍼컴퍼니",
   "license": "AGPL-3.0",
